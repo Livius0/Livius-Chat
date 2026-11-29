@@ -22,6 +22,9 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0
 .brand img{width:34px;height:34px;border-radius:50%}
 nav .gh{font-size:15px;color:var(--mut);text-decoration:none;border:1px solid var(--line);padding:7px 14px;border-radius:999px;transition:.2s}
 nav .gh:hover{color:var(--ink);border-color:var(--mut)}
+nav .right{display:flex;align-items:center;gap:14px}
+nav .lang a{color:var(--mut);text-decoration:none;font-size:14px;margin-left:8px}
+nav .lang a.on{color:var(--ink);font-weight:700}
 
 .hero{text-align:center;padding:56px 0 30px}
 .logo{position:relative;width:132px;height:132px;margin:0 auto 34px;isolation:isolate}
@@ -101,87 +104,102 @@ footer a{color:var(--mut)}
 <div class="wrap">
   <nav>
     <a class="brand" href="#"><img src="logo.gif" alt="">Livius Chat</a>
-    <a class="gh" href="https://github.com/Livius0/livius-chat">Source on GitHub</a>
+    <div class="right">
+      <span class="lang"><a href="?lang=en" id="b-en">EN</a><a href="?lang=it" id="b-it">IT</a></span>
+      <a class="gh" href="https://github.com/Livius0/livius-chat" data-it="Codice su GitHub">Source on GitHub</a>
+    </div>
   </nav>
 
   <section class="hero">
     <div class="logo"><img src="logo.gif" alt="Livius Chat logo"></div>
     <h1><span style="animation-delay:.15s">Livius</span> <span style="animation-delay:.3s">Chat</span></h1>
-    <p class="tag">Chat, voice, streaming and games with your friends. Devices connect directly to each other.</p>
-    <div class="chips"><span>Peer-to-peer</span><span>No account</span><span>Free & open source</span></div>
+    <p class="tag" data-it="Chat, vocale, dirette, una piazza 3D e giochi con gli amici. I dispositivi si collegano direttamente tra loro.">Chat, voice, streaming, a 3D plaza and games with your friends. Devices connect directly to each other.</p>
+    <div class="chips"><span>Peer-to-peer</span><span data-it="Nessun account">No account</span><span data-it="Gratis e open source">Free & open source</span></div>
 
     <div class="dl" id="download">
       <a class="btn win" href="https://github.com/Livius0/livius-chat/releases/latest/download/livius-chat.exe">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg>
-        <span><b>Download for Windows</b><small>livius-chat.exe · Windows 10/11</small></span>
+        <span><b data-it="Scarica per Windows">Download for Windows</b><small>livius-chat.exe · Windows 10/11</small></span>
       </a>
       <a class="btn and" href="https://github.com/Livius0/livius-chat/releases/latest/download/livius-chat.apk">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
-        <span><b>Download for Android</b><small>livius-chat.apk · Android 9+</small></span>
+        <span><b data-it="Scarica per Android">Download for Android</b><small>livius-chat.apk · Android 9+</small></span>
       </a>
       <a class="btn and" href="https://github.com/Livius0/livius-chat/releases/latest/download/livius-chat-linux">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M6.5 8l3 2.5-3 2.5M11.5 13h5"/></svg>
-        <span><b>Download for Linux</b><small>livius-chat-linux · x86_64</small></span>
+        <span><b data-it="Scarica per Linux">Download for Linux</b><small>livius-chat-linux · x86_64</small></span>
       </a>
       <a class="btn and" href="https://livius0.github.io/livius-web/">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14 14 0 0 1 0 19M12 2.5a14 14 0 0 0 0 19"/></svg>
-        <span><b>Open in the browser</b><small>Web version · nothing to install</small></span>
+        <span><b data-it="Apri nel browser">Open in the browser</b><small data-it="Versione web · meglio con Chrome o Edge">Web version · best in Chrome or Edge</small></span>
       </a>
     </div>
-    <p class="note">All versions on the <a href="https://github.com/Livius0/livius-chat/releases">releases page</a>. On Linux, make the file executable first: <code>chmod +x livius-chat-linux</code>.</p>
+    <p class="note" data-it="Tutte le versioni nella <a href=&quot;https://github.com/Livius0/livius-chat/releases&quot;>pagina delle release</a>. Su Linux rendi prima eseguibile il file: <code>chmod +x livius-chat-linux</code>. La versione web va meglio con Chrome o Edge, anche per la webcam.">All versions on the <a href="https://github.com/Livius0/livius-chat/releases">releases page</a>. On Linux, make the file executable first: <code>chmod +x livius-chat-linux</code>. The web version works best in Chrome or Edge, webcam included.</p>
 
     <div class="video reveal">
-      <video src="demo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+      <video id="demo" src="demo.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
     </div>
   </section>
 
-  <h2 class="reveal">What you can do</h2>
+  <h2 class="reveal" data-it="Cosa puoi fare">What you can do</h2>
   <div class="grid">
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.8A8 8 0 1 1 21 12z"/></svg></div><h3>Groups & chat</h3><p>Text and voice channels, replies, mentions, reactions and file sharing.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5"/></svg></div><h3>Voice</h3><p>Noise suppression, push-to-talk and per-user volume.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 20.5h8M10 8.5l4 2-4 2z"/></svg></div><h3>Screen sharing</h3><p>Up to 1080p at 60 fps, with app audio. Webcam with blurred background.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></div><h3>Soundboard</h3><p>Everyone adds their own sounds and everyone hears them.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7 10.5v4M5 12.5h4M15.5 11.5h.01M18 13.5h.01"/></svg></div><h3>3D plaza & games</h3><p>A shared 3D plaza with Livius City, an arcade, a casino and more.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><h3>Friends & calls</h3><p>Add friends with a code, private chats and calls that ring like a phone call.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="13" height="10" rx="1.5"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M6 18h6"/></svg></div><h3>All your devices</h3><p>PC and phone on the same account, linked with a code and kept in sync.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5a14 14 0 0 1 0 19M12 2.5a14 14 0 0 0 0 19"/></svg></div><h3>Your language</h3><p>English, Italian and Spanish. Follows your system language.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.8A8 8 0 1 1 21 12z"/></svg></div><h3 data-it="Gruppi e chat">Groups & chat</h3><p data-it="Canali di testo e vocali, risposte, menzioni, reazioni e file.">Text and voice channels, replies, mentions, reactions and file sharing.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5"/></svg></div><h3 data-it="Voce">Voice</h3><p data-it="Riduzione del rumore, cancellazione dell'eco, push-to-talk e volume per persona.">Noise suppression, echo cancellation, push-to-talk and per-user volume.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 20.5h8M10 8.5l4 2-4 2z"/></svg></div><h3 data-it="Dirette e webcam">Streaming & webcam</h3><p data-it="Fino a 1080p a 60 fps con l'audio di un programma. Webcam a riquadri con sfondo sfocato.">Up to 1080p at 60 fps with app audio. Webcam in tiles with blurred background.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></div><h3 data-it="Soundboard">Soundboard</h3><p data-it="Ognuno aggiunge i suoi suoni e li sentono tutti.">Everyone adds their own sounds and everyone hears them.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7 10.5v4M5 12.5h4M15.5 11.5h.01M18 13.5h.01"/></svg></div><h3 data-it="Piazza 3D e giochi">3D plaza & games</h3><p data-it="Una piazza 3D in comune con Livius City, l'arcade, il casinò e altro.">A shared 3D plaza with Livius City, an arcade, a casino and more.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v10M9 9.5h4.5a2 2 0 0 1 0 4H10a2 2 0 0 0 0 4h5"/></svg></div><h3 data-it="LiviusPoints e cosmetici">LiviusPoints & cosmetics</h3><p data-it="Punti ogni giorno e giocando, da spendere in cornici, banner, cappelli e giacche.">Points every day and by playing, to spend on frames, banners, hats and jackets.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><h3 data-it="Amici e chiamate">Friends & calls</h3><p data-it="Amici con un codice, chat e chiamate private che squillano come una telefonata.">Add friends with a code, private chats and calls that ring like a phone call.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="13" height="10" rx="1.5"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M6 18h6"/></svg></div><h3 data-it="Tutti i tuoi dispositivi">All your devices</h3><p data-it="PC e telefono sullo stesso account, collegati con un codice e sincronizzati.">PC and phone on the same account, linked with a code and kept in sync.</p></div>
   </div>
 
-  <h2 class="reveal">What's new</h2>
+  <h2 class="reveal" data-it="Novità">What's new</h2>
   <div class="news">
     <div class="item reveal"><ul>
-      <li><b>3D plaza:</b> new camera, benches, dogs to pet, a bar and jackets in the shop.</li>
-      <li><b>Livius City:</b> bigger board with stations and utilities, endless games and a list of your properties.</li>
-      <li><b>Casino and arcade:</b> roulette in sync for everyone and new ways to play Evil and Shot.</li>
-      <li><b>Streaming:</b> stream audio only for viewers, and share the audio of a single app.</li>
-      <li><b>More platforms:</b> Linux and a web version that runs in the browser.</li>
+      <li data-it="<b>Dirette più fluide:</b> la qualità si adatta alla connessione, anche con poca banda in uscita."><b>Smoother streaming:</b> quality adapts to your connection, even on a slow upload.</li>
+      <li data-it="<b>Videochiamate:</b> webcam a riquadri, ping di ogni persona e cancellazione dell'eco."><b>Video calls:</b> webcam tiles, everyone's ping and echo cancellation.</li>
+      <li data-it="<b>Livius Plaza:</b> cani da accarezzare, panchine, bar e nuovi cosmetici nel Livius Shop."><b>Livius Plaza:</b> dogs to pet, benches, a bar and new cosmetics in the Livius Shop.</li>
+      <li data-it="<b>Giochi:</b> Livius City più grande, arcade e roulette uguale per tutti."><b>Games:</b> a bigger Livius City, the arcade and a roulette in sync for everyone.</li>
+      <li data-it="<b>Ovunque:</b> Windows, Linux, Android e browser (meglio con Chrome o Edge)."><b>Everywhere:</b> Windows, Linux, Android and the browser (best in Chrome or Edge).</li>
     </ul></div>
   </div>
 
-  <h2 class="reveal">Free. No subscription.</h2>
+  <h2 class="reveal" data-it="Gratis. Nessun abbonamento.">Free. No subscription.</h2>
   <div class="free reveal">
-    <div class="row"><div></div><div class="hd">Discord (free)</div><div class="hd us">Livius Chat</div></div>
-    <div class="row"><div>Screen sharing</div><div>720p · 30 fps</div><div class="us">1080p · 60 fps</div></div>
-    <div class="row"><div>Sending files</div><div>Small size limit per file</div><div class="us">Sent directly to your friends</div></div>
-    <div class="row"><div>Account</div><div>Email and password</div><div class="us">Just a name</div></div>
-    <div class="row"><div>Price</div><div>Nitro for HD streaming</div><div class="us">Free, open source</div></div>
+    <div class="row"><div></div><div class="hd" data-it="Discord (gratis)">Discord (free)</div><div class="hd us">Livius Chat</div></div>
+    <div class="row"><div data-it="Condivisione schermo">Screen sharing</div><div>720p · 30 fps</div><div class="us">1080p · 60 fps</div></div>
+    <div class="row"><div data-it="Invio di file">Sending files</div><div data-it="Limite piccolo per file">Small size limit per file</div><div class="us" data-it="Arrivano direttamente agli amici">Sent directly to your friends</div></div>
+    <div class="row"><div>Account</div><div data-it="Email e password">Email and password</div><div class="us" data-it="Solo un nome">Just a name</div></div>
+    <div class="row"><div data-it="Prezzo">Price</div><div data-it="Nitro per le dirette HD">Nitro for HD streaming</div><div class="us" data-it="Gratis, open source">Free, open source</div></div>
   </div>
-  <p class="free-note reveal">Discord limits refer to the free plan at the time of writing.</p>
+  <p class="free-note reveal" data-it="I limiti di Discord si riferiscono al piano gratuito al momento della scrittura.">Discord limits refer to the free plan at the time of writing.</p>
 
-  <h2 class="reveal">No central server</h2>
+  <h2 class="reveal" data-it="Nessun server centrale">No central server</h2>
   <div class="p2p reveal">
-    <div class="dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg>Your PC</div>
+    <div class="dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg><span data-it="Il tuo PC">Your PC</span></div>
     <div class="link"><div class="lane"><i></i></div><div class="lane"><i></i></div></div>
-    <div class="dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>Friend's phone</div>
+    <div class="dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg><span data-it="Telefono di un amico">Friend's phone</span></div>
   </div>
-  <p class="p2p-text reveal">Messages, voice and video go straight between devices over encrypted connections. Your chats stay on the devices of your group.</p>
+  <p class="p2p-text reveal" data-it="Messaggi, voce e video vanno direttamente da un dispositivo all'altro, cifrati. Le chat restano sui dispositivi del gruppo.">Messages, voice and video go straight between devices over encrypted connections. Your chats stay on the devices of your group.</p>
 
   <footer>
-    <span>Livius Chat · GPL-3.0 · Not affiliated with Discord</span>
-    <span><a href="https://github.com/Livius0/livius-chat">GitHub</a> · <a href="https://github.com/Livius0/livius-chat/issues">Ideas & feedback</a> · <a href="privacy.html">Privacy & Terms</a></span>
+    <span data-it="Livius Chat · GPL-3.0 · Non affiliato a Discord">Livius Chat · GPL-3.0 · Not affiliated with Discord</span>
+    <span><a href="https://github.com/Livius0/livius-chat">GitHub</a> · <a href="https://github.com/Livius0/livius-chat/issues" data-it="Idee e consigli">Ideas & feedback</a> · <a href="privacy.html" data-it="Privacy e termini">Privacy & Terms</a></span>
   </footer>
 </div>
 <script>
+// Lingua: ?lang=it / ?lang=en, altrimenti quella del browser. Il video segue la lingua.
+(function () {
+  const q = new URLSearchParams(location.search).get('lang');
+  const it = q ? q === 'it' : (navigator.language || '').toLowerCase().startsWith('it');
+  document.getElementById(it ? 'b-it' : 'b-en').classList.add('on');
+  if (!it) return;
+  document.documentElement.lang = 'it';
+  document.querySelectorAll('[data-it]').forEach(el => { el.innerHTML = el.getAttribute('data-it'); });
+  const v = document.getElementById('demo');
+  v.src = 'demo-it.mp4'; v.poster = 'poster-it.jpg';
+  document.title = 'Livius Chat — chat, vocale, dirette e giochi';
+})();
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>

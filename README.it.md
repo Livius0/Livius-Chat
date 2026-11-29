@@ -1,74 +1,59 @@
 # Livius Chat
 
-Chat, vocale, streaming e minigiochi tra amici. Per PC Windows e Android.
+Chat, vocale, dirette, una piazza 3D e giochi tra amici. Per Windows, Linux, Android e browser.
 
 Simile a Discord, ma senza server centrale: i dispositivi si collegano direttamente (peer-to-peer). Nessun account.
 
+[![Guarda il video](docs/poster-it.jpg)](https://livius0.github.io/livius-chat/?lang=it)
 
-
-
-
-https://github.com/user-attachments/assets/50b87b86-f61e-4f3f-bf59-707a4c8e3b0d
-
-
-
-
-
-
+*Video: [Italiano](docs/demo-it.mp4) · [English](docs/demo.mp4)*
 
 *English version: [README.md](README.md)*
 
-## Funzioni
+## Cosa puoi fare
 
 **Gruppi e chat**
 - Gruppi con canali di testo e vocali
-- Ingresso con codice o file d'invito
-- Risposte, @menzioni, @tutti, reazioni, emoji
-- Messaggi fissati, ricerca, "sta scrivendo"
-- Invio di file
-- Stato (online, assente, non disturbare, invisibile) con messaggio
-- Notifiche e pallino dei non letti
+- Si entra con un codice o un file di invito
+- Risposte, @menzioni, reazioni, emoji, messaggi fissati, ricerca
+- Condivisione di file
+- Stato con messaggio personale, notifiche e contatori dei non letti
 
-**Vocale e video**
-- Vocale con riduzione del rumore
-- Push-to-talk, muto, volume per utente
-- Condivisione schermo o finestra, 720p/1080p a 30/60 fps
-- Audio del PC in condivisione
-- Webcam con sfondo sfocato o personalizzato
-- Soundboard condivisa (mp3, wav, ogg, flac, m4a)
-- Overlay nei giochi (PC)
-- La chiamata resta attiva mentre navighi in altri gruppi
+**Voce e video**
+- Vocale con riduzione del rumore e cancellazione dell'eco
+- Push-to-talk, volume per persona, ping di ogni membro
+- Condivisione dello schermo o di una finestra fino a 1080p a 60 fps, con l'audio di un solo programma
+- Webcam con sfondo sfocato o personalizzato, a riquadri come in una videochiamata
+- La qualità si adatta alla connessione, così le dirette restano fluide anche con poca banda in uscita
+- Soundboard condivisa
+
+**Livius Plaza**
+- Una piazza 3D dove tutto il gruppo può camminare insieme
+- Panchine, un bar, cani da accarezzare, gente che passa
+- Mosse, oggetti e un avatar da cambiare quando vuoi
+
+**Giochi**
+- Livius City: un gioco da tavolo per tutta la piazza
+- Arcade: tiro al bersaglio, zombie, bombe e un gioco di disegno
+- Casinò: roulette, slot, blackjack e ruota, solo con i LiviusPoints
+- Il Mostro e altri giochi di gruppo
+
+**LiviusPoints e cosmetici**
+- Punti ogni giorno e giocando
+- Si spendono nel Livius Shop: cornici del profilo, banner, cappelli, giacche e mosse
+- Non si comprano e non hanno valore in denaro
 
 **Amici**
 - Codice amico personale
-- Chat e chiamate private
-- Messaggi consegnati anche se l'amico è offline
+- Chat e chiamate private che squillano come una telefonata
+- I messaggi arrivano anche se l'amico è offline
 
-**Gestione gruppo**
-- Host automatico: se l'host esce, subentra un altro membro
+**Gruppi e dispositivi**
+- Host automatico: se l'host esce, un altro prende il suo posto
 - Ruoli: proprietario, moderatori, membri
-- Espulsione temporanea o per sempre
+- PC e telefono sullo stesso account, sempre sincronizzati
 
-**Minigiochi**
-- Il Mostro (3D, più mappe)
-- L'Infiltrato (parole e votazioni)
-
-**Più dispositivi**
-- PC e telefono sullo stesso account, collegati con un codice
-- Profilo, gruppi e amici sincronizzati
-
-**Lingue**
-- Italiano, inglese e spagnolo
-- Segue la lingua del sistema, si cambia nelle Impostazioni
-
-**Android**
-- Interfaccia dedicata al telefono
-- Tutti gli obiettivi della fotocamera
-- Condivisione schermo del telefono
-- Chiamate in arrivo a schermo intero
-- Schermo spento avvicinando l'orecchio
-- Joystick touch nei giochi
-- Attiva in background
+**Lingue**: italiano, inglese e spagnolo.
 
 ## Discord vs Livius Chat
 
@@ -80,6 +65,17 @@ https://github.com/user-attachments/assets/50b87b86-f61e-4f3f-bf59-707a4c8e3b0d
 | Giochi | Esterni | Integrati |
 
 Progetto indipendente, non affiliato a Discord. Grafica e suoni originali.
+
+## Installazione
+
+- **Windows**: `livius-chat.exe`
+- **Linux**: `livius-chat-linux` (rendilo eseguibile con `chmod +x`)
+- **Android**: `livius-chat.apk` (Android 9+)
+- **Web**: [livius0.github.io/livius-web](https://livius0.github.io/livius-web/), senza installare niente
+
+I file sono nelle [Release](../../releases/latest).
+
+La versione web funziona meglio con **Chrome** o **Edge**, webcam e condivisione schermo comprese. Con Firefox puoi scrivere, parlare e guardare gli altri, ma non mandare la tua webcam o il tuo schermo. Dai browser del telefono non si può condividere lo schermo: usa l'app Android.
 
 ## Tecnica
 
@@ -99,20 +95,14 @@ Progetto indipendente, non affiliato a Discord. Grafica e suoni originali.
 |---|---|
 | Messaggi e reazioni | A tutto il gruppo, firmati |
 | Voce | Diretta tra i membri |
-| Schermo e webcam | H.264 diretto a chi guarda |
+| Schermo e webcam | H.264 diretto a chi guarda, con i pezzi persi rimandati e la qualità adattata alla rete |
 | File e suoni | Dal mittente, verificati con hash |
 | Messaggi ad amici offline | Cifrati, letti alla riapertura |
 
-**Profilo ed esportazione**
+**Profilo**
 - Il profilo resta sul dispositivo.
-- Per spostarlo: il dispositivo già configurato mostra un codice temporaneo, l'altro lo inserisce e riceve il profilo su un collegamento diretto cifrato.
-- Poi i dispositivi restano sincronizzati, sempre senza server.
-
-## Installazione
-
-- Windows: `livius-chat.exe`
-- Android: `livius-chat.apk` (Android 9+)
+- Per spostarlo, il dispositivo già configurato mostra un codice temporaneo: l'altro lo inserisce e riceve il profilo su un collegamento diretto cifrato.
 
 ## Idee e consigli
 
-Idee, suggerimenti e consigli sono benvenuti: apri una [issue](../../issues) o una discussione.
+Idee e suggerimenti sono benvenuti: apri una [issue](../../issues) o una discussione.
