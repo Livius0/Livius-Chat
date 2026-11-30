@@ -4,7 +4,7 @@ Chat, vocale, dirette, una piazza 3D e giochi tra amici. Per Windows, Linux, And
 
 Simile a Discord, ma senza server centrale: i dispositivi si collegano direttamente (peer-to-peer). Nessun account.
 
-[![Guarda il video](docs/poster-it.jpg)](https://livius0.github.io/livius-chat/?lang=it)
+[![Guarda il video](docs/poster-it.jpg)](https://livius0.github.io/Livius-Chat/?lang=it)
 
 *Video: [Italiano](docs/demo-it.mp4) · [English](docs/demo.mp4)*
 
