@@ -25,6 +25,14 @@ nav .gh:hover{color:var(--ink);border-color:var(--mut)}
 nav .right{display:flex;align-items:center;gap:14px}
 nav .lang a{color:var(--mut);text-decoration:none;font-size:14px;margin-left:8px}
 nav .lang a.on{color:var(--ink);font-weight:700}
+nav .dona{font-size:15px;color:#fff;text-decoration:none;background:#d9485f;padding:7px 14px;border-radius:999px;font-weight:700;transition:.2s}
+nav .dona:hover{background:#ec5b72}
+@media (max-width:560px){nav .gh{display:none}nav .right{gap:10px}}
+.support{margin:22px auto 0;max-width:620px;text-align:center;border:1px solid var(--line);border-radius:18px;padding:26px 22px}
+.support p{color:var(--mut);margin-bottom:16px}
+.support a{display:inline-flex;align-items:center;gap:9px;background:#d9485f;color:#fff;text-decoration:none;font-weight:800;padding:12px 22px;border-radius:999px;transition:.2s}
+.support a:hover{background:#ec5b72;transform:translateY(-1px)}
+.support svg{width:18px;height:18px}
 
 .hero{text-align:center;padding:56px 0 30px}
 .logo{position:relative;width:132px;height:132px;margin:0 auto 34px;isolation:isolate}
@@ -107,6 +115,7 @@ footer a{color:var(--mut)}
     <div class="right">
       <span class="lang"><a href="?lang=en" id="b-en">EN</a><a href="?lang=it" id="b-it">IT</a></span>
       <a class="gh" href="https://github.com/Livius0/livius-chat" data-it="Codice su GitHub">Source on GitHub</a>
+      <a class="dona" href="https://www.paypal.com/donate/?hosted_button_id=LKC7ZEBZGVZBA" target="_blank" rel="noopener" data-it="Dona">Donate</a>
     </div>
   </nav>
 
@@ -173,6 +182,10 @@ footer a{color:var(--mut)}
     <div class="row"><div data-it="Prezzo">Price</div><div data-it="Nitro per le dirette HD">Nitro for HD streaming</div><div class="us" data-it="Gratis, open source">Free, open source</div></div>
   </div>
   <p class="free-note reveal" data-it="I limiti di Discord si riferiscono al piano gratuito al momento della scrittura.">Discord limits refer to the free plan at the time of writing.</p>
+  <div class="support reveal">
+    <p data-it="Livius Chat è gratis e lo resterà. Se ti piace e vuoi aiutarmi a portarlo avanti, puoi fare una donazione.">Livius Chat is free and will stay free. If you like it and want to help keep it going, you can make a donation.</p>
+    <a href="https://www.paypal.com/donate/?hosted_button_id=LKC7ZEBZGVZBA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 5.3 3.1 1.7-1.9 3.2-3.1 5.3-3.1 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg><span data-it="Dona con PayPal">Donate with PayPal</span></a>
+  </div>
 
   <h2 class="reveal" data-it="Nessun server centrale">No central server</h2>
   <div class="p2p reveal">
@@ -184,7 +197,7 @@ footer a{color:var(--mut)}
 
   <footer>
     <span data-it="Livius Chat · GPL-3.0 · Non affiliato a Discord">Livius Chat · GPL-3.0 · Not affiliated with Discord</span>
-    <span><a href="https://github.com/Livius0/livius-chat">GitHub</a> · <a href="https://github.com/Livius0/livius-chat/issues" data-it="Idee e consigli">Ideas & feedback</a> · <a href="privacy.html" data-it="Privacy e termini">Privacy & Terms</a></span>
+    <span><a href="https://github.com/Livius0/livius-chat">GitHub</a> · <a href="https://github.com/Livius0/livius-chat/issues" data-it="Idee e consigli">Ideas & feedback</a> · <a href="privacy.html" data-it="Privacy e termini">Privacy & Terms</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=LKC7ZEBZGVZBA" target="_blank" rel="noopener" data-it="Dona">Donate</a></span>
   </footer>
 </div>
 <script>
