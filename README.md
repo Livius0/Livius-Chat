@@ -45,7 +45,7 @@ No central server: devices connect directly to each other (peer-to-peer). No acc
 - A 3D town shared by the whole group: a plaza in the middle, avenues, a ring road, a park with a lake, a stadium and a neighbourhood with houses
 - Walk, run and jump; your avatar moves its mouth while you talk in voice
 - Passers-by to talk to, traffic, traffic lights, a minimap and a town guide
-- Shops you walk into: bar, pharmacy, post office, minimarket, bank, jeweller, pizzeria, cinema, hotel, casino, arcade and the Livius Shop, each with its own music
+- Shops you walk into: bar, pharmacy, post office, minimarket, bank, jeweller, pizzeria, cinema, hotel, casino, arcade and the Livius Shop, each with its own music. What you buy is handed to you over the counter and stays in your hand: a sandwich, a pizza, an ice cream, a coffee
 - Vehicles from the dealership: scooter, bike, moped, car, van and sports car. Lock them, take friends along, repair them at the garage, fill up at the gas station
 - Houses: apartments with a balcony, small villas and villas with a pool and a terrace. Furnish them, invite friends, play your PC's music on the jukebox
 - Jobs: street cleaner, shop assistant, postman, mechanic and police officer

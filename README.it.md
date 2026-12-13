@@ -45,7 +45,7 @@ Nessun server centrale: i dispositivi si collegano direttamente tra loro (peer-t
 - Una città 3D in comune per tutto il gruppo: la piazza al centro, i viali, la circonvallazione, il parco col laghetto, lo stadio e il quartiere con le case
 - Si cammina, si corre e si salta; l'avatar muove la bocca mentre parli in vocale
 - Passanti con cui parlare, traffico, semafori, mini mappa e una guida della città
-- Locali dove si entra a piedi: bar, farmacia, posta, minimarket, banca, gioielleria, pizzeria, cinema, albergo, casinò, sala giochi e Livius Shop, ognuno con la sua musica
+- Locali dove si entra a piedi: bar, farmacia, posta, minimarket, banca, gioielleria, pizzeria, cinema, albergo, casinò, sala giochi e Livius Shop, ognuno con la sua musica. Quello che compri te lo passano sopra il bancone e lo tieni in mano: un panino, una pizza, un gelato, un caffè
 - Veicoli dalla concessionaria: monopattino, bici, motorino, auto, furgone e auto sportiva. Si chiudono a chiave, si portano gli amici, si riparano in officina e si fa benzina al distributore
 - Case: appartamenti col balcone, villette e ville con piscina e terrazzo. Si arredano, si invitano gli amici e col juke-box si sente la musica del tuo PC
 - Lavori: netturbino, commesso, postino, meccanico e poliziotto
