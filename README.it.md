@@ -46,12 +46,12 @@ Nessun server centrale: i dispositivi si collegano direttamente tra loro (peer-t
 - Si cammina, si corre e si salta; l'avatar muove la bocca mentre parli in vocale
 - Passanti con cui parlare, traffico, semafori, mini mappa e una guida della città
 - Locali dove si entra a piedi: bar, farmacia, posta, minimarket, banca, gioielleria, pizzeria, cinema, albergo, casinò, sala giochi e Livius Shop, ognuno con la sua musica. Quello che compri te lo passano sopra il bancone e lo tieni in mano: un panino, una pizza, un gelato, un caffè
-- Veicoli dalla concessionaria: monopattino, bici, motorino, auto, furgone e auto sportiva. Si chiudono a chiave, si portano gli amici, si riparano in officina e si fa benzina al distributore
+- Veicoli dalla concessionaria: monopattino, bici, motorino, auto, furgone e auto sportiva. Si chiudono a chiave, si portano gli amici, si riparano in officina e si fa benzina al distributore. Le auto si inclinano in curva e si abbassano in frenata; moto e bici piegano insieme a chi guida
 - Case: appartamenti col balcone, villette e ville con piscina e terrazzo. Si arredano, si invitano gli amici e col juke-box si sente la musica del tuo PC
 - Lavori: netturbino, commesso, postino, meccanico e poliziotto
-- Rapine con la banda: passamontagna, si resta alla cassa e poi si scappa dalla polizia. Col furgone si carica la merce e si rivende
+- Rapine con la banda: passamontagna, si resta alla cassa e poi si scappa dalla polizia. Col furgone si carica la merce e la si vende a piedi al ricettatore, con la polizia seminata. La sportiva della stradale va più forte della tua e ti può speronare
 - Corse clandestine sulla circonvallazione
-- Se ti prendono, passi qualche minuto in cella al commissariato
+- Se ti prendono, passi 5 minuti in cella al commissariato, oppure paghi la cauzione per uscire: 200 LP la prima volta, poi raddoppia a ogni arresto fino a 10.000
 
 **Giochi**
 - Livius City: un gioco da tavolo per tutto il gruppo

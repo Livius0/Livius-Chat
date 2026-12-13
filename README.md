@@ -46,12 +46,12 @@ No central server: devices connect directly to each other (peer-to-peer). No acc
 - Walk, run and jump; your avatar moves its mouth while you talk in voice
 - Passers-by to talk to, traffic, traffic lights, a minimap and a town guide
 - Shops you walk into: bar, pharmacy, post office, minimarket, bank, jeweller, pizzeria, cinema, hotel, casino, arcade and the Livius Shop, each with its own music. What you buy is handed to you over the counter and stays in your hand: a sandwich, a pizza, an ice cream, a coffee
-- Vehicles from the dealership: scooter, bike, moped, car, van and sports car. Lock them, take friends along, repair them at the garage, fill up at the gas station
+- Vehicles from the dealership: scooter, bike, moped, car, van and sports car. Lock them, take friends along, repair them at the garage, fill up at the gas station. Cars lean into corners and dip when braking; bikes and mopeds lean with the rider
 - Houses: apartments with a balcony, small villas and villas with a pool and a terrace. Furnish them, invite friends, play your PC's music on the jukebox
 - Jobs: street cleaner, shop assistant, postman, mechanic and police officer
-- Robberies with your crew: put on the balaclava, stay at the till, then get away from the police. With your van you can load the goods and sell them on
+- Robberies with your crew: put on the balaclava, stay at the till, then get away from the police. With your van you can load the goods and sell them on foot to the fence, once the police are off your tail. The highway patrol sports car is faster than yours and can ram you
 - Street races on the ring road
-- Get caught and you spend a few minutes in a cell at the police station
+- Get caught and you spend 5 minutes in a cell at the police station, or pay bail to get out: 200 LP the first time, doubling each time you're arrested, up to 10,000
 
 **Games**
 - Livius City: a board game for the whole group
