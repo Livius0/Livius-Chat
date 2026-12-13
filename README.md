@@ -1,14 +1,27 @@
 # Livius Chat
 
-Chat, voice, streaming, a 3D plaza and games with friends. For Windows, Linux, Android and the web.
+Chat, voice, streaming, a 3D town and games with your friends. For Windows, Linux, Android and the web.
 
-Similar to Discord, but with no central server: devices connect directly to each other (peer-to-peer). No account needed.
+No central server: devices connect directly to each other (peer-to-peer). No account, no subscription.
 
 [![Watch the video](docs/poster.jpg)](https://livius0.github.io/Livius-Chat/)
 
 *Video: [English](docs/demo.mp4) · [Italiano](docs/demo-it.mp4)*
 
 *Versione italiana: [README.it.md](README.it.md)*
+
+## Screenshots
+
+| | |
+|---|---|
+| ![The plaza](docs/screens/plaza.jpg) | ![The town](docs/screens/town.jpg) |
+| The plaza, in the middle of the town | Livius Avenue, shops and traffic |
+| ![Driving](docs/screens/drive.jpg) | ![Gas station](docs/screens/gas.jpg) |
+| Cars, vans, scooters and bikes | Fill up at the gas station |
+| ![Robbery](docs/screens/heist.jpg) | ![Villa](docs/screens/villa.jpg) |
+| Robberies with your crew | Houses to buy and furnish |
+| ![Casino](docs/screens/casino.jpg) | ![Chat](docs/screens/chat.jpg) |
+| Casino, arcade and other games | Groups, voice and screen sharing |
 
 ## Features
 
@@ -18,6 +31,7 @@ Similar to Discord, but with no central server: devices connect directly to each
 - Replies, @mentions, reactions, emoji, pinned messages, search
 - File sharing
 - Status with a custom message, notifications and unread badges
+- The group owner sets its name and picture
 
 **Voice and video**
 - Voice chat with noise suppression and echo cancellation
@@ -25,22 +39,29 @@ Similar to Discord, but with no central server: devices connect directly to each
 - Screen or window sharing up to 1080p at 60 fps, with the audio of a single app
 - Webcam with blurred or custom background, shown in tiles like a video call
 - Quality adapts to your connection, so streams stay smooth even on a slow upload
-- Shared soundboard
+- Shared soundboard, managed by the owner and the moderators
 
-**Livius Plaza**
-- A 3D plaza where everyone in the group can walk around together
-- Benches, a bar, dogs to pet, people passing by
-- Moves, items and an avatar you can change whenever you want
+**The town**
+- A 3D town shared by the whole group: a plaza in the middle, avenues, a ring road, a park with a lake, a stadium and a neighbourhood with houses
+- Walk, run and jump; your avatar moves its mouth while you talk in voice
+- Passers-by to talk to, traffic, traffic lights, a minimap and a town guide
+- Shops you walk into: bar, pharmacy, post office, minimarket, bank, jeweller, pizzeria, cinema, hotel, casino, arcade and the Livius Shop, each with its own music
+- Vehicles from the dealership: scooter, bike, moped, car, van and sports car. Lock them, take friends along, repair them at the garage, fill up at the gas station
+- Houses: apartments with a balcony, small villas and villas with a pool and a terrace. Furnish them, invite friends, play your PC's music on the jukebox
+- Jobs: street cleaner, shop assistant, postman, mechanic and police officer
+- Robberies with your crew: put on the balaclava, stay at the till, then get away from the police. With your van you can load the goods and sell them on
+- Street races on the ring road
+- Get caught and you spend a few minutes in a cell at the police station
 
 **Games**
-- Livius City: a board game for the whole plaza
+- Livius City: a board game for the whole group
 - Arcade: shooting gallery, zombies, bombs and a drawing game
 - Casino: roulette, slots, blackjack and the wheel, played only with LiviusPoints
-- The Monster and other group games
+- Livius Monster, Livius Hide and other group games
 
 **LiviusPoints and cosmetics**
-- Points every day and by playing
-- Spend them in the Livius Shop: profile frames, banners, hats, jackets and moves
+- Points every day, from jobs and by playing
+- Spend them on houses, furniture, vehicles and in the Livius Shop: profile frames, banners, hats, jackets and moves
 - They can't be bought and have no cash value
 
 **Friends**
@@ -51,26 +72,27 @@ Similar to Discord, but with no central server: devices connect directly to each
 **Groups and devices**
 - Automatic host: if the host leaves, someone else takes over
 - Roles: owner, moderators, members
-- PC and phone on the same account, kept in sync
+- PC and phone on the same account, kept in sync: profile, house, vehicles
 
 **Languages**: English, Italian and Spanish.
 
-## Discord vs Livius Chat
+## Why Livius Chat
 
-| | Discord | Livius Chat |
+| | Many chat apps | Livius Chat |
 |---|---|---|
 | Servers | Central | None, peer-to-peer |
 | Account | Email and password | Just a name |
-| Messages | On the servers | On the members' devices |
+| Messages | On the company's servers | On the members' devices |
+| Screen sharing (free) | Often 720p · 30 fps | 1080p · 60 fps |
 | Games | External | Built in |
 
-Independent project, not affiliated with Discord. Original graphics and sounds.
+Independent project. Original graphics, music and sounds; the few downloaded sounds are CC0.
 
 ## Install
 
 - **Windows**: `livius-chat.exe`
 - **Linux**: `livius-chat-linux` (make it executable with `chmod +x`)
-- **Android**: `livius-chat.apk` (Android 9+)
+- **Android**: `livius-chat.apk` (Android 9+, 64-bit)
 - **Web**: [livius0.github.io/livius-web](https://livius0.github.io/livius-web/), nothing to install
 
 Downloads are in [Releases](../../releases/latest).
@@ -80,7 +102,7 @@ The web version works best in **Chrome** or **Edge**, webcam and screen sharing 
 ## Technical
 
 **Language**: Rust.
-**Main libraries**: egui/eframe (UI), iroh and iroh-gossip (networking), Opus (voice), H.264 (video), RNNoise (noise suppression).
+**Main libraries**: egui/eframe (UI), wgpu (3D), iroh and iroh-gossip (networking), Opus (voice), H.264 (video), RNNoise (noise suppression).
 
 **Network**
 - Each device has its own identity, generated locally.
@@ -88,6 +110,7 @@ The web version works best in **Chrome** or **Edge**, webcam and screen sharing 
 - The group code is used to find who is online. There is no central list of groups.
 - Messages are signed by their author.
 - The group state is copied to every member, so the host can change without losing anything.
+- A phone in the background slows down its updates to save battery.
 
 **What travels and how**
 
@@ -102,6 +125,10 @@ The web version works best in **Chrome** or **Edge**, webcam and screen sharing 
 **Profile**
 - Your profile stays on your device.
 - To move it, the device already set up shows a temporary code; the other one enters it and receives the profile over a direct encrypted connection.
+
+## Support
+
+Livius Chat is free and will stay free. If you like it, you can [make a donation with PayPal](https://www.paypal.com/donate/?hosted_button_id=LKC7ZEBZGVZBA). Donations don't give LiviusPoints or any advantage in the game.
 
 ## Ideas and feedback
 

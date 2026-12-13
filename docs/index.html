@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Livius Chat — chat, voice, streaming & games</title>
-<meta name="description" content="Peer-to-peer chat, voice, screen sharing, a 3D plaza and games with friends. Windows, Linux, Android and web. No account, no central server.">
+<title>Livius Chat — chat, voice, streaming, a 3D town & games</title>
+<meta name="description" content="Peer-to-peer chat, voice, screen sharing, a 3D town and games with friends. Windows, Linux, Android and web. No account, no central server.">
 <meta property="og:title" content="Livius Chat">
-<meta property="og:description" content="Chat, voice, streaming, a 3D plaza & games with friends. Peer-to-peer, for Windows, Linux, Android and the browser.">
+<meta property="og:description" content="Chat, voice, streaming, a 3D town & games with friends. Peer-to-peer, for Windows, Linux, Android and the browser.">
 <meta property="og:image" content="poster.jpg">
 <link rel="icon" href="logo.png">
 <style>
@@ -99,6 +99,16 @@ h2{font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-.02em;text-ali
 .free .us.hd{color:var(--acc)}
 .free-note{text-align:center;color:var(--mut);font-size:13px;margin-top:12px}
 @media (max-width:560px){.free .row>div{padding:12px 10px;font-size:13.5px}}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.shot{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:zoom-in;transition:transform .25s,border-color .25s}
+.shot:hover{transform:translateY(-3px);border-color:#4a4d58}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#0d0e11}
+.shot figcaption{padding:12px 16px 14px;font-size:15px;color:var(--mut)}
+.shot figcaption b{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,8,10,.92);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+@media (max-width:560px){.shots{grid-template-columns:1fr}}
 footer{margin-top:100px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer a{color:var(--mut)}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
@@ -122,7 +132,7 @@ footer a{color:var(--mut)}
   <section class="hero">
     <div class="logo"><img src="logo.gif" alt="Livius Chat logo"></div>
     <h1><span style="animation-delay:.15s">Livius</span> <span style="animation-delay:.3s">Chat</span></h1>
-    <p class="tag" data-it="Chat, vocale, dirette, una piazza 3D e giochi con gli amici. I dispositivi si collegano direttamente tra loro.">Chat, voice, streaming, a 3D plaza and games with your friends. Devices connect directly to each other.</p>
+    <p class="tag" data-it="Chat, vocale, dirette, una città 3D e giochi con gli amici. I dispositivi si collegano direttamente tra loro.">Chat, voice, streaming, a 3D town and games with your friends. Devices connect directly to each other.</p>
     <div class="chips"><span>Peer-to-peer</span><span data-it="Nessun account">No account</span><span data-it="Gratis e open source">Free & open source</span></div>
 
     <div class="dl" id="download">
@@ -156,32 +166,48 @@ footer a{color:var(--mut)}
     <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3.5"/></svg></div><h3 data-it="Voce">Voice</h3><p data-it="Riduzione del rumore, cancellazione dell'eco, push-to-talk e volume per persona.">Noise suppression, echo cancellation, push-to-talk and per-user volume.</p></div>
     <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 20.5h8M10 8.5l4 2-4 2z"/></svg></div><h3 data-it="Dirette e webcam">Streaming & webcam</h3><p data-it="Fino a 1080p a 60 fps con l'audio di un programma. Webcam a riquadri con sfondo sfocato.">Up to 1080p at 60 fps with app audio. Webcam in tiles with blurred background.</p></div>
     <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></div><h3 data-it="Soundboard">Soundboard</h3><p data-it="Ognuno aggiunge i suoi suoni e li sentono tutti.">Everyone adds their own sounds and everyone hears them.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7 10.5v4M5 12.5h4M15.5 11.5h.01M18 13.5h.01"/></svg></div><h3 data-it="Piazza 3D e giochi">3D plaza & games</h3><p data-it="Una piazza 3D in comune con Livius City, l'arcade, il casinò e altro.">A shared 3D plaza with Livius City, an arcade, a casino and more.</p></div>
-    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v10M9 9.5h4.5a2 2 0 0 1 0 4H10a2 2 0 0 0 0 4h5"/></svg></div><h3 data-it="LiviusPoints e cosmetici">LiviusPoints & cosmetics</h3><p data-it="Punti ogni giorno e giocando, da spendere in cornici, banner, cappelli e giacche.">Points every day and by playing, to spend on frames, banners, hats and jackets.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7 10.5v4M5 12.5h4M15.5 11.5h.01M18 13.5h.01"/></svg></div><h3 data-it="Una città 3D">A 3D town</h3><p data-it="Una città in comune per tutto il gruppo: piazza, viali, parco, stadio e locali dove si entra a piedi.">A town shared by the whole group: plaza, avenues, park, stadium and shops you walk into.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 16.5h14M6.5 16.5V12l2-4.5h7l2 4.5v4.5"/><circle cx="8" cy="17.5" r="1.8"/><circle cx="16" cy="17.5" r="1.8"/><path d="M6.5 12h11"/></svg></div><h3 data-it="Veicoli e case">Vehicles & houses</h3><p data-it="Auto, furgoni, motorini e bici. Appartamenti, villette e ville da arredare, con piscina e juke-box.">Cars, vans, mopeds and bikes. Apartments, small villas and villas to furnish, with a pool and a jukebox.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6-4.5-4.1 6-.7z"/></svg></div><h3 data-it="Lavori, rapine e corse">Jobs, robberies & races</h3><p data-it="Lavori per guadagnare punti, rapine con la banda, polizia alle calcagna e corse sulla circonvallazione.">Jobs to earn points, robberies with your crew, the police on your tail and races on the ring road.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7 10.5v4M5 12.5h4M15.5 11.5h.01M18 13.5h.01"/></svg></div><h3 data-it="Giochi">Games</h3><p data-it="Livius City, sala giochi, casinò, Livius Monster e Livius Hide.">Livius City, the arcade, the casino, Livius Monster and Livius Hide.</p></div>
+    <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v10M9 9.5h4.5a2 2 0 0 1 0 4H10a2 2 0 0 0 0 4h5"/></svg></div><h3 data-it="LiviusPoints e cosmetici">LiviusPoints & cosmetics</h3><p data-it="Punti ogni giorno, con i lavori e giocando. Non si comprano e non valgono soldi.">Points every day, from jobs and by playing. They can't be bought and have no cash value.</p></div>
     <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><h3 data-it="Amici e chiamate">Friends & calls</h3><p data-it="Amici con un codice, chat e chiamate private che squillano come una telefonata.">Add friends with a code, private chats and calls that ring like a phone call.</p></div>
     <div class="card reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="13" height="10" rx="1.5"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M6 18h6"/></svg></div><h3 data-it="Tutti i tuoi dispositivi">All your devices</h3><p data-it="PC e telefono sullo stesso account, collegati con un codice e sincronizzati.">PC and phone on the same account, linked with a code and kept in sync.</p></div>
   </div>
 
+  <h2 class="reveal" data-it="Fai un giro in città">Take a look around</h2>
+  <div class="shots">
+    <figure class="shot reveal"><img src="screens/plaza.jpg" alt="" loading="lazy"><figcaption><b data-it="La piazza">The plaza</b><span data-it="Il punto d'incontro del gruppo, al centro della città.">Where the group meets, in the middle of the town.</span></figcaption></figure>
+    <figure class="shot reveal"><img src="screens/town.jpg" alt="" loading="lazy"><figcaption><b data-it="Il corso">Livius Avenue</b><span data-it="Negozi, semafori, passanti e traffico.">Shops, traffic lights, passers-by and traffic.</span></figcaption></figure>
+    <figure class="shot reveal"><img src="screens/drive.jpg" alt="" loading="lazy"><figcaption><b data-it="In auto">On the road</b><span data-it="Sei veicoli dalla concessionaria, dal monopattino all'auto sportiva.">Six vehicles at the dealership, from the scooter to the sports car.</span></figcaption></figure>
+    <figure class="shot reveal"><img src="screens/gas.jpg" alt="" loading="lazy"><figcaption><b data-it="Il distributore">The gas station</b><span data-it="Ti fermi tra le pompe, fai il pieno e riparti dall'uscita.">Stop between the pumps, fill up and drive out the exit.</span></figcaption></figure>
+    <figure class="shot reveal"><img src="screens/heist.jpg" alt="" loading="lazy"><figcaption><b data-it="Rapina con la banda">Robbery with your crew</b><span data-it="Passamontagna per tutti, poi via prima che arrivi la polizia.">Balaclavas on, then get away before the police show up.</span></figcaption></figure>
+    <figure class="shot reveal"><img src="screens/villa.jpg" alt="" loading="lazy"><figcaption><b data-it="Case">Houses</b><span data-it="Appartamenti, villette e ville con piscina, da arredare.">Apartments, small villas and villas with a pool, to furnish.</span></figcaption></figure>
+    <figure class="shot reveal"><img src="screens/casino.jpg" alt="" loading="lazy"><figcaption><b data-it="Casinò e sala giochi">Casino & arcade</b><span data-it="Roulette, slot, blackjack e cabinati, solo con i LiviusPoints.">Roulette, slots, blackjack and arcade cabinets, only with LiviusPoints.</span></figcaption></figure>
+    <figure class="shot reveal"><img src="screens/chat.jpg" alt="" loading="lazy"><figcaption><b data-it="Gruppi e vocale">Groups & voice</b><span data-it="Canali di testo e vocali, dirette dello schermo e webcam.">Text and voice channels, screen sharing and webcam.</span></figcaption></figure>
+  </div>
+  <div class="lb" id="lb"><img alt=""></div>
+
   <h2 class="reveal" data-it="Novità">What's new</h2>
   <div class="news">
     <div class="item reveal"><ul>
-      <li data-it="<b>Dirette più fluide:</b> la qualità si adatta alla connessione, anche con poca banda in uscita."><b>Smoother streaming:</b> quality adapts to your connection, even on a slow upload.</li>
-      <li data-it="<b>Videochiamate:</b> webcam a riquadri, ping di ogni persona e cancellazione dell'eco."><b>Video calls:</b> webcam tiles, everyone's ping and echo cancellation.</li>
-      <li data-it="<b>Livius Plaza:</b> cani da accarezzare, panchine, bar e nuovi cosmetici nel Livius Shop."><b>Livius Plaza:</b> dogs to pet, benches, a bar and new cosmetics in the Livius Shop.</li>
-      <li data-it="<b>Giochi:</b> Livius City più grande, arcade e roulette uguale per tutti."><b>Games:</b> a bigger Livius City, the arcade and a roulette in sync for everyone.</li>
-      <li data-it="<b>Ovunque:</b> Windows, Linux, Android e browser (meglio con Chrome o Edge)."><b>Everywhere:</b> Windows, Linux, Android and the browser (best in Chrome or Edge).</li>
+      <li data-it="<b>La città:</b> la piazza è diventata il centro di una città intera, con viali, circonvallazione, parco, stadio e locali dove si entra a piedi."><b>The town:</b> the plaza is now the centre of a whole town, with avenues, a ring road, a park, a stadium and shops you walk into.</li>
+      <li data-it="<b>Case e veicoli:</b> appartamenti, villette e ville da arredare; sei veicoli, officina e distributore con il negozietto."><b>Houses and vehicles:</b> apartments, small villas and villas to furnish; six vehicles, a garage and a gas station with its own shop.</li>
+      <li data-it="<b>Lavori e rapine:</b> netturbino, postino, meccanico, poliziotto; rapine con la banda, inseguimenti, cella e corse clandestine."><b>Jobs and robberies:</b> street cleaner, postman, mechanic, police officer; robberies with your crew, chases, jail and street races.</li>
+      <li data-it="<b>Gruppi:</b> il proprietario sceglie nome e immagine del gruppo e gestisce la soundboard con i moderatori."><b>Groups:</b> the owner sets the group's name and picture and manages the soundboard with the moderators.</li>
+      <li data-it="<b>Più leggera:</b> sul PC la città va alla frequenza dello schermo; sul telefono in background consuma meno batteria."><b>Lighter:</b> on PC the town runs at your screen's refresh rate; a phone in the background uses less battery.</li>
     </ul></div>
   </div>
 
   <h2 class="reveal" data-it="Gratis. Nessun abbonamento.">Free. No subscription.</h2>
   <div class="free reveal">
-    <div class="row"><div></div><div class="hd" data-it="Discord (gratis)">Discord (free)</div><div class="hd us">Livius Chat</div></div>
-    <div class="row"><div data-it="Condivisione schermo">Screen sharing</div><div>720p · 30 fps</div><div class="us">1080p · 60 fps</div></div>
+    <div class="row"><div></div><div class="hd" data-it="Altre app (gratis)">Other apps (free)</div><div class="hd us">Livius Chat</div></div>
+    <div class="row"><div data-it="Condivisione schermo">Screen sharing</div><div data-it="Spesso 720p · 30 fps">Often 720p · 30 fps</div><div class="us">1080p · 60 fps</div></div>
     <div class="row"><div data-it="Invio di file">Sending files</div><div data-it="Limite piccolo per file">Small size limit per file</div><div class="us" data-it="Arrivano direttamente agli amici">Sent directly to your friends</div></div>
     <div class="row"><div>Account</div><div data-it="Email e password">Email and password</div><div class="us" data-it="Solo un nome">Just a name</div></div>
-    <div class="row"><div data-it="Prezzo">Price</div><div data-it="Nitro per le dirette HD">Nitro for HD streaming</div><div class="us" data-it="Gratis, open source">Free, open source</div></div>
+    <div class="row"><div data-it="Prezzo">Price</div><div data-it="Un abbonamento per le dirette HD">A subscription for HD streaming</div><div class="us" data-it="Gratis, open source">Free, open source</div></div>
   </div>
-  <p class="free-note reveal" data-it="I limiti di Discord si riferiscono al piano gratuito al momento della scrittura.">Discord limits refer to the free plan at the time of writing.</p>
+  <p class="free-note reveal" data-it="Limiti tipici dei piani gratuiti di molte app di chat.">Typical limits of the free plans of many chat apps.</p>
   <div class="support reveal">
     <p data-it="Livius Chat è gratis e lo resterà. Se ti piace e vuoi aiutarmi a portarlo avanti, puoi fare una donazione.">Livius Chat is free and will stay free. If you like it and want to help keep it going, you can make a donation.</p>
     <a href="https://www.paypal.com/donate/?hosted_button_id=LKC7ZEBZGVZBA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.1 0 3.6 1.2 5.3 3.1 1.7-1.9 3.2-3.1 5.3-3.1 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg><span data-it="Dona con PayPal">Donate with PayPal</span></a>
@@ -196,7 +222,7 @@ footer a{color:var(--mut)}
   <p class="p2p-text reveal" data-it="Messaggi, voce e video vanno direttamente da un dispositivo all'altro, cifrati. Le chat restano sui dispositivi del gruppo.">Messages, voice and video go straight between devices over encrypted connections. Your chats stay on the devices of your group.</p>
 
   <footer>
-    <span data-it="Livius Chat · GPL-3.0 · Non affiliato a Discord">Livius Chat · GPL-3.0 · Not affiliated with Discord</span>
+    <span data-it="Livius Chat · GPL-3.0 · Progetto indipendente">Livius Chat · GPL-3.0 · Independent project</span>
     <span><a href="https://github.com/Livius0/livius-chat">GitHub</a> · <a href="https://github.com/Livius0/livius-chat/issues" data-it="Idee e consigli">Ideas & feedback</a> · <a href="privacy.html" data-it="Privacy e termini">Privacy & Terms</a> · <a href="https://www.paypal.com/donate/?hosted_button_id=LKC7ZEBZGVZBA" target="_blank" rel="noopener" data-it="Dona">Donate</a></span>
   </footer>
 </div>
@@ -212,6 +238,13 @@ footer a{color:var(--mut)}
   const v = document.getElementById('demo');
   v.src = 'demo-it.mp4'; v.poster = 'poster-it.jpg';
   document.title = 'Livius Chat — chat, vocale, dirette e giochi';
+})();
+// Immagini: clic per vederle grandi, clic o Esc per chiudere.
+(function () {
+  const lb = document.getElementById('lb'), im = lb.querySelector('img');
+  document.querySelectorAll('.shot img').forEach(i => i.addEventListener('click', () => { im.src = i.src; lb.classList.add('on'); }));
+  lb.addEventListener('click', () => lb.classList.remove('on'));
+  addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
 })();
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
