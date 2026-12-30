@@ -12,16 +12,18 @@ Nessun server centrale: i dispositivi si collegano direttamente tra loro (peer-t
 
 ## Immagini
 
+![La piazza](docs/screens/plaza.jpg)
+
+*La piazza, al centro della città*
+
 | | |
 |---|---|
-| ![La piazza](docs/screens/plaza.jpg) | ![La città](docs/screens/town.jpg) |
-| La piazza, al centro della città | Il corso, i negozi e il traffico |
-| ![In auto](docs/screens/drive.jpg) | ![Distributore](docs/screens/gas.jpg) |
-| Auto, furgoni, motorini e bici | Benzina al distributore |
-| ![Rapina](docs/screens/heist.jpg) | ![Villa](docs/screens/villa.jpg) |
-| Rapine con la tua banda | Case da comprare e arredare |
-| ![Casinò](docs/screens/casino.jpg) | ![Chat](docs/screens/chat.jpg) |
-| Casinò, sala giochi e altri giochi | Gruppi, vocale e condivisione dello schermo |
+| ![La città](docs/screens/town.jpg) | ![In auto](docs/screens/drive.jpg) |
+| Il corso, i negozi e il traffico | Auto, furgoni, motorini e bici |
+| ![Distributore](docs/screens/gas.jpg) | ![Rapina](docs/screens/heist.jpg) |
+| Benzina al distributore | Rapine con la tua banda |
+| ![Villa](docs/screens/villa.jpg) | ![Casinò](docs/screens/casino.jpg) |
+| Case da comprare e arredare | Casinò, sala giochi e altri giochi |
 
 ## Cosa puoi fare
 
@@ -38,17 +40,22 @@ Nessun server centrale: i dispositivi si collegano direttamente tra loro (peer-t
 - Push-to-talk, volume per persona, ping di ogni membro
 - Condivisione dello schermo o di una finestra fino a 1080p a 60 fps, con l'audio di un solo programma
 - Webcam con sfondo sfocato o personalizzato, a riquadri come in una videochiamata
+- Chi trasmette non deve mandare il video a tutti: gli spettatori se lo passano tra loro, alla stessa qualità
 - La qualità si adatta alla connessione, così le dirette restano fluide anche con poca banda in uscita
 - Soundboard condivisa, gestita dal proprietario e dai moderatori
 
 **La città**
 - Una città 3D in comune per tutto il gruppo: la piazza al centro, i viali, la circonvallazione, il parco col laghetto, lo stadio e il quartiere con le case
+- In piazza: giostra, fontana, caffè e mercatino. Intorno: parco giochi, roseto, campetto e tavoli da scacchi. Ci si siede su panchine e tavolini, e si va su altalene, scivolo e giostra
+- Piazza pubblica: la città con altre persone, fino a 20 per piazza. Si parla a voce con chi è vicino; si può silenziare, bloccare o segnalare chiunque
+- Autobus di linea con quattro fermate. Il biglietto costa 1 LP, e ogni tanto sale il controllore
+- Ombre che seguono persone, auto, alberi ed edifici, su PC con una scheda video
 - Si cammina, si corre e si salta; l'avatar muove la bocca mentre parli in vocale
 - Passanti con cui parlare, traffico, semafori, mini mappa e una guida della città
 - Locali dove si entra a piedi: bar, farmacia, posta, minimarket, banca, gioielleria, pizzeria, cinema, albergo, casinò, sala giochi e Livius Shop, ognuno con la sua musica. Quello che compri te lo passano sopra il bancone e lo tieni in mano: un panino, una pizza, un gelato, un caffè
 - Veicoli dalla concessionaria: monopattino, bici, motorino, auto, furgone e auto sportiva. Si chiudono a chiave, si portano gli amici, si riparano in officina e si fa benzina al distributore. Le auto si inclinano in curva e si abbassano in frenata; moto e bici piegano insieme a chi guida
 - Case: appartamenti col balcone, villette e ville con piscina e terrazzo. Si arredano, si invitano gli amici e col juke-box si sente la musica del tuo PC
-- Lavori: netturbino, commesso, postino, meccanico e poliziotto
+- Lavori: netturbino, commesso, postino, meccanico, autista dell'autobus e poliziotto
 - Rapine con la banda: passamontagna, si resta alla cassa e poi si scappa dalla polizia. Col furgone si carica la merce e la si vende a piedi al ricettatore, con la polizia seminata. La sportiva della stradale va più forte della tua e ti può speronare
 - Corse clandestine sulla circonvallazione
 - Se ti prendono, passi 5 minuti in cella al commissariato, oppure paghi la cauzione per uscire: 200 LP la prima volta, poi raddoppia a ogni arresto fino a 10.000
@@ -68,6 +75,7 @@ Nessun server centrale: i dispositivi si collegano direttamente tra loro (peer-t
 - Codice amico personale
 - Chat e chiamate private che squillano come una telefonata
 - I messaggi arrivano anche se l'amico è offline
+- Puoi bloccare chi vuoi: niente richieste, messaggi e chiamate, e nei gruppi in comune non lo vedi scrivere e non lo senti. Non viene avvisato, e vale su tutti i tuoi dispositivi
 
 **Gruppi e dispositivi**
 - Host automatico: se l'host esce, un altro prende il suo posto
@@ -118,7 +126,7 @@ La versione web va meglio con **Chrome** o **Edge**, anche per webcam e condivis
 |---|---|
 | Messaggi e reazioni | A tutto il gruppo, firmati |
 | Voce | Direttamente tra i membri |
-| Schermo e webcam | H.264 direttamente a chi guarda, con i pezzi persi rimandati e la qualità adattata alla rete |
+| Schermo e webcam | H.264 a chi guarda, direttamente o passando da un altro spettatore, con i pezzi persi rimandati e la qualità adattata alla rete |
 | File e suoni | Da chi li manda, controllati con l'hash |
 | Messaggi agli amici offline | Cifrati, letti quando aprono l'app |
 
@@ -129,6 +137,10 @@ La versione web va meglio con **Chrome** o **Edge**, anche per webcam e condivis
 ## Sostieni il progetto
 
 Livius Chat è gratis e lo resterà. Se ti piace, puoi [fare una donazione con PayPal](https://www.paypal.com/donate/?hosted_button_id=LKC7ZEBZGVZBA). Le donazioni non danno LiviusPoints né vantaggi nel gioco.
+
+## Licenza
+
+Dalla 0.3.2 vale la [licenza di Livius Chat](LICENSE): si usa gratis e si può copiare senza modifiche, ma non vendere. Le versioni precedenti restano con licenza GPL-3.0.
 
 ## Idee e consigli
 
