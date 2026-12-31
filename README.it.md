@@ -25,7 +25,7 @@ Nessun server centrale: i dispositivi si collegano direttamente tra loro (peer-t
 | ![Villa](docs/screens/villa.jpg) | ![Casinò](docs/screens/casino.jpg) |
 | Case da comprare e arredare | Casinò, sala giochi e altri giochi |
 | ![Notte](docs/screens/night.jpg) | ![Pioggia](docs/screens/rain.jpg) |
-| La piazza di notte | Pozzanghere che riflettono la città |
+| Fari accesi di notte | Pozzanghere che riflettono la città |
 
 ## Cosa puoi fare
 

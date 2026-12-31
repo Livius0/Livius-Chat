@@ -25,7 +25,7 @@ No central server: devices connect directly to each other (peer-to-peer). No acc
 | ![Villa](docs/screens/villa.jpg) | ![Casino](docs/screens/casino.jpg) |
 | Houses to buy and furnish | Casino, arcade and other games |
 | ![Night](docs/screens/night.jpg) | ![Rain](docs/screens/rain.jpg) |
-| The plaza at night | Puddles that mirror the city |
+| Headlights on, at night | Puddles that mirror the city |
 
 ## Features
 
