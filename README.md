@@ -24,6 +24,8 @@ No central server: devices connect directly to each other (peer-to-peer). No acc
 | Fill up at the gas station | Robberies with your crew |
 | ![Villa](docs/screens/villa.jpg) | ![Casino](docs/screens/casino.jpg) |
 | Houses to buy and furnish | Casino, arcade and other games |
+| ![Night](docs/screens/night.jpg) | ![Rain](docs/screens/rain.jpg) |
+| The plaza at night | Puddles that mirror the city |
 
 ## Features
 
@@ -48,8 +50,11 @@ No central server: devices connect directly to each other (peer-to-peer). No acc
 - A 3D town shared by the whole group: a plaza in the middle, avenues, a ring road, a park with a lake, a stadium and a neighbourhood with houses
 - In the plaza: a carousel, a fountain, a café and a street market. Around it: a playground, a rose garden, a sports court and chess tables. Sit on the benches and at the tables, and have a go on the swings, the slide and the carousel
 - Public plaza: the town with other people, up to 20 per plaza. You talk to whoever is nearby; you can mute, block or report anyone
-- A bus line with four stops. A ticket costs 1 LP, and now and then the inspector gets on
+- Two bus lines: the ring line, which also serves the houses street, and the central one. A ticket costs 1 LP, and now and then the inspector gets on
 - Shadows that follow people, cars, trees and buildings, on PCs with a graphics card
+- Day, sunset and night, with street lamps and headlights that light up the road; sun, clouds and rain with thunder. A day lasts 48 minutes and is the same for everyone, or pick the time and weather yourself in the settings
+- Rain leaves puddles that mirror the city and then dry up; car paint and windows reflect what is around them
+- You open the door to get in and out of vehicles
 - Walk, run and jump; your avatar moves its mouth while you talk in voice
 - Passers-by to talk to, traffic, traffic lights, a minimap and a town guide
 - Shops you walk into: bar, pharmacy, post office, minimarket, bank, jeweller, pizzeria, cinema, hotel, casino, arcade and the Livius Shop, each with its own music. What you buy is handed to you over the counter and stays in your hand: a sandwich, a pizza, an ice cream, a coffee

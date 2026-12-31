@@ -24,6 +24,8 @@ Nessun server centrale: i dispositivi si collegano direttamente tra loro (peer-t
 | Benzina al distributore | Rapine con la tua banda |
 | ![Villa](docs/screens/villa.jpg) | ![Casinò](docs/screens/casino.jpg) |
 | Case da comprare e arredare | Casinò, sala giochi e altri giochi |
+| ![Notte](docs/screens/night.jpg) | ![Pioggia](docs/screens/rain.jpg) |
+| La piazza di notte | Pozzanghere che riflettono la città |
 
 ## Cosa puoi fare
 
@@ -48,8 +50,11 @@ Nessun server centrale: i dispositivi si collegano direttamente tra loro (peer-t
 - Una città 3D in comune per tutto il gruppo: la piazza al centro, i viali, la circonvallazione, il parco col laghetto, lo stadio e il quartiere con le case
 - In piazza: giostra, fontana, caffè e mercatino. Intorno: parco giochi, roseto, campetto e tavoli da scacchi. Ci si siede su panchine e tavolini, e si va su altalene, scivolo e giostra
 - Piazza pubblica: la città con altre persone, fino a 20 per piazza. Si parla a voce con chi è vicino; si può silenziare, bloccare o segnalare chiunque
-- Autobus di linea con quattro fermate. Il biglietto costa 1 LP, e ogni tanto sale il controllore
+- Due linee di autobus: la circolare, che passa anche dalla via delle case, e quella del centro. Il biglietto costa 1 LP, e ogni tanto sale il controllore
 - Ombre che seguono persone, auto, alberi ed edifici, su PC con una scheda video
+- Giorno, tramonto e notte, con lampioni e fanali che illuminano la strada; sole, nuvole e pioggia coi tuoni. Un giorno dura 48 minuti ed è uguale per tutti, oppure scegli tu ora e tempo dalle impostazioni
+- Con la pioggia si formano pozzanghere che riflettono la città e poi si asciugano; carrozzerie e vetri riflettono quello che hanno intorno
+- Si sale e si scende dai veicoli aprendo lo sportello
 - Si cammina, si corre e si salta; l'avatar muove la bocca mentre parli in vocale
 - Passanti con cui parlare, traffico, semafori, mini mappa e una guida della città
 - Locali dove si entra a piedi: bar, farmacia, posta, minimarket, banca, gioielleria, pizzeria, cinema, albergo, casinò, sala giochi e Livius Shop, ognuno con la sua musica. Quello che compri te lo passano sopra il bancone e lo tieni in mano: un panino, una pizza, un gelato, un caffè
